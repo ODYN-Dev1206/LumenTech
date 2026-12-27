@@ -14,23 +14,23 @@ const photos = [
   },
 
   {
-    name: "Engineer testing with a meter",
+    name: "Solar panel laid out",
     id: "workingEngineer3",
-    src: "/images/hero/pexels-trinh-tr-n-191284110-14614016.jpg",
-    alt: "Engineer testing for fault with a meter"
+    src: "images/hero/pexels-thisisengineering-19895911.jpg",
+    alt: "Laid out Solar Panel"
   },
 
   {
     name: "Engineer working on a power line",
     id: "workingEngineer4",
-    src: "/images/hero/pexels-farlight-34969202.jpg",
+    src: "/images/hero/pexels-florida-solar-fix-2154752009-33379360.jpg",
     alt: "Engineer working on a power line"
   },
 
   {
     name: "Clean Solar Panel",
     id: "solarPanel1",
-    src: "/images/hero/pexels-farlight-34969202.jpg",
+    src: "/images/hero/pexels-rolanddrz-16880204.jpg",
     alt: "Neatly arranged Solar Panel"
   },
 
@@ -58,7 +58,7 @@ const photos = [
   {
     name: "Meter Switch",
     id: "switch2",
-    src: "/images/hero/pexels-elite-power-group-661996115-38171184.jpg",
+    src: "/images/hero/pexels-kelly-4320480.jpg",
     alt: "Power Switch"
   },
 

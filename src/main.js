@@ -26,4 +26,4 @@ showPhoto();
 setInterval(() => {
   current = (current + 1) % slides.length;
   showPhoto();
-}, 5000);
+}, 3600000);
