@@ -21,8 +21,12 @@
 
     .electrical,
     .solar,
-    .security {
-      background: #252C35;
+    .security,
+    .maintenance,
+    .supply,
+    .consultancy,
+    .training {
+      background: $slategraphite;
       border: 1px solid rgba(255, 255, 255, 0.07);
       border-radius: 0.75rem;
       overflow: hidden;
@@ -32,20 +36,6 @@
         box-shadow 0.3s ease,
         border-color 0.3s ease;
 
-      &:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.24);
-        border-color: rgba(214, 168, 79, 0.25);
-      }
-
-      .article-img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-      }
-
       .intro {
         display: flex;
         flex-direction: column;
@@ -53,18 +43,18 @@
         align-items: flex-start;
         gap: 0.75rem;
         width: 100%;
-        padding: clamp(1.5rem, 3vw, 2.5rem);
-        color: #F4F5F6;
+        padding: clamp(1.25rem, 3vw, 2rem);
+        color: $cloudwhite;
 
         h3 {
-          font-size: clamp(1.5rem, 2.2vw, 2rem);
+          font-size: clamp(1.25rem, 2vw, 2rem);
           line-height: 1.2;
           margin: 0;
         }
 
         p {
-          color: #AAB2BC;
-          font-size: clamp(0.9rem, 1.1vw, 1rem);
+          color: $steelgrey;
+          font-size: clamp(0.85rem, 1.1vw, 1rem);
           line-height: 1.7;
           margin: 0;
         }
@@ -80,7 +70,7 @@
           transition: color 0.25s ease;
 
           &:hover {
-            color: #F4F5F6;
+            color: $cloudwhite;
           }
 
           &:focus-visible {
@@ -91,22 +81,25 @@
       }
     }
 
-  
     .electrical {
       display: grid;
       grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
       width: 100%;
-      min-height: 20rem;
+      min-height: 22rem;
 
       .article-img {
-        min-height: 20rem;
+        display: block;
+        width: 100%;
+        height: 22rem;
+        object-fit: cover;
+        object-position: center;
       }
 
       .intro {
-        min-height: 20rem;
+        min-height: 22rem;
+        padding: 2rem;
       }
     }
-
 
     .sub-services {
       display: grid;
@@ -116,18 +109,107 @@
       .solar,
       .security {
         display: grid;
-        grid-template-rows: 11rem 1fr;
+        grid-template-rows: 10rem 1fr;
         min-width: 0;
-        min-height: 26rem;
+        min-height: 24rem;
+
+        .article-img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+        }
 
         .intro {
-          min-height: 15rem;
+          min-height: 14rem;
+        }
+      }
+    }
+
+    .additional-services {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 1rem;
+
+      .additional-heading {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        h3 {
+          color: $cloudwhite;
+          font-size: clamp(1.4rem, 2vw, 1.8rem);
+          margin: 0;
+        }
+
+        p {
+          color: $steelgrey;
+          font-size: 0.95rem;
+          line-height: 1.6;
+          max-width: 42rem;
+          margin: 0;
+        }
+      }
+
+      .additional-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.25rem;
+
+        article {
+          min-width: 0;
+          min-height: 16rem;
+
+          .intro {
+            height: 100%;
+            padding: 1.5rem;
+            gap: 0.65rem;
+
+            .service-number {
+              color: $electricgold;
+              font-size: 0.75rem;
+              font-weight: 600;
+              letter-spacing: 0.1em;
+            }
+
+            h3 {
+              font-size: clamp(1rem, 1.3vw, 1.25rem);
+            }
+
+            p {
+              font-size: 0.85rem;
+            }
+
+            a {
+              font-size: 0.8rem;
+            }
+          }
         }
       }
     }
   }
 }
-
+@media (hover: hover) and (pointer: fine) {
+  .services-section {
+    .services {
+      .electrical,
+      .solar,
+      .security,
+      .maintenance,
+      .supply,
+      .consultancy,
+      .training {
+        &:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 14px 32px rgba(0, 0, 0, 0.24);
+          border-color: rgba(214, 168, 79, 0.25);
+        }
+      }
+    }
+  }
+}
 
 @media (min-width: 768px) and (max-width: 1023.98px) {
   .services-section {
@@ -137,15 +219,15 @@
       gap: 1.5rem;
 
       .electrical {
-        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-        min-height: 24rem;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        min-height: 20rem;
 
-        .article-img,
-        .intro {
-          min-height: 24rem;
+        .article-img {
+          height: 20rem;
         }
 
         .intro {
+          min-height: 20rem;
           padding: 1.5rem;
         }
       }
@@ -156,18 +238,23 @@
         .solar,
         .security {
           grid-template-rows: 9rem 1fr;
-          min-height: 24rem;
+          min-height: 23rem;
 
           .intro {
+            min-height: 14rem;
             padding: 1.25rem;
-            min-height: 15rem;
           }
+        }
+      }
+
+      .additional-services {
+        .additional-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
         }
       }
     }
   }
 }
-
 
 @media (max-width: 767.98px) {
   .services-section {
@@ -180,30 +267,46 @@
 
       .electrical {
         grid-template-columns: 1fr;
-        grid-template-rows: 14rem auto;
+        grid-template-rows: 12rem auto;
         min-height: auto;
 
         .article-img {
-          min-height: 14rem;
+          height: 12rem;
         }
 
         .intro {
-          min-height: 15rem;
+          min-height: 14rem;
           padding: 1.5rem;
         }
       }
 
-
       .sub-services {
         grid-template-columns: 1fr;
-        gap: 1.5rem;.solar,
+        gap: 1.5rem;
+
+        .solar,
         .security {
-          grid-template-rows: 13rem auto;
+          grid-template-rows: 12rem auto;
           min-height: auto;
 
           .intro {
-            min-height: 14rem;
+            min-height: 13rem;
             padding: 1.5rem;
+          }
+        }
+      }
+
+      .additional-services {
+        .additional-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 1rem;
+
+          article {
+            min-height: 15rem;
+
+            .intro {
+              padding: 1.1rem;
+            }
           }
         }
       }
@@ -211,21 +314,20 @@
   }
 }
 
-
 @media (max-width: 480px) {
   .services-section {
     padding: 1rem;
 
     .services {
       .electrical {
-        grid-template-rows: 12rem auto;
+        grid-template-rows: 11rem auto;
 
         .article-img {
-          min-height: 12rem;
+          height: 11rem;
         }
 
         .intro {
-          min-height: 14rem;
+          min-height: 13rem;
           padding: 1.25rem;
         }
       }
@@ -236,8 +338,22 @@
           grid-template-rows: 11rem auto;
 
           .intro {
-            min-height: 13rem;
+            min-height: 12rem;
             padding: 1.25rem;
+          }
+        }
+      }
+
+      .additional-services {
+        .additional-grid {
+          grid-template-columns: 1fr;
+
+          article {
+            min-height: auto;
+
+            .intro {
+              padding: 1.25rem;
+            }
           }
         }
       }
