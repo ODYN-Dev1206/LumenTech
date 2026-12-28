@@ -30,10 +30,18 @@ setInterval(() => {
 
 
 document.querySelectorAll(".article-img").forEach((img) => {
-  const matches = photos.filter((p) => p.keyword === img.dataset.keyword);
+  const matches = photos.filter((p) => p.keywords?.includes(img.dataset.keyword));
   if (matches.length === 0) return;
 
   const photo = matches[Math.floor(Math.random() * matches.length)];
   img.src = photo.src;
   img.alt = photo.alt || photo.name;
 });
+
+const abtImg = document.querySelector('.about-img');
+const abtPhoto = photos.find((photo) => photo.keywords?.includes(abtImg.dataset.keyword));
+
+if (abtPhoto) {
+  abtImg.src = abtPhoto.src;
+  abtImg.alt = abtPhoto.alt || abtPhoto.name;
+}

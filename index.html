@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Manrope:wght@200..800&family=Sora:wght@100..800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="/src/styles/main.scss">
+    //<link rel="stylesheet" href="https:/cloudflare.com">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LUMEN-TECH</title>
@@ -61,7 +62,6 @@
         <img
           class="hero-img"
           id="heroImg"
-          src=""
           alt=""
         >
 
@@ -80,7 +80,7 @@
           <p>
             From dependable electrical installations to
             intelligent security and sustainable energy solutions
-            We deliver reliable systems designed for your space
+            We deliver reliable systems designed for your space.
           </p>
 
           <div class="hero-actions">
@@ -115,7 +115,7 @@
       </section>
 
 
-      <section class="services-section">
+      <section class="services-section" alt="Services Section">
         <h2>Our Services</h2>
 
         <div class="services">
@@ -124,7 +124,6 @@
               class="article-img"
               id="electImg"
               data-keyword="electeng"
-              src=""
               alt="Electrical engineering and power distribution"
             >
 
@@ -146,7 +145,6 @@
                 class="article-img"
                 id="solarImg"
                 data-keyword="solar"
-                src=""
                 alt="Solar energy and power solutions"
               >
 
@@ -165,7 +163,6 @@
                 class="article-img"
                 id="secImg"
                 data-keyword="security"
-                src=""
                 alt="Smart security and automation systems"
               >
 
@@ -244,6 +241,80 @@
           </div>
         </div>
       </section>
+
+
+      <section class="about-section" aria-labelledby="about-heading">
+        <article class="about-article">
+          <img
+            class="about-img"
+            src="/assets/about-engineering.jpg"
+            alt="Lumen-Tech engineer working on an electrical installation"
+            data-keyword="about"
+          >
+
+          <div class="introduction">
+            <span>GET TO KNOW US</span>
+
+            <h2 id="about-heading">Engineering Reliable Solutions</h2>
+
+            <div class="intro-content">
+              <p>
+                Lumen-Tech is an integrated engineering and technology solutions
+                company focused on advancing electrical infrastructure, energy
+                systems and intelligent technologies. Our scope spans electrical
+                engineering, renewable energy, smart security and automation,
+                alongside equipment supply, procurement, engineering consultancy
+                and project delivery. We also embrace technical training, research,
+                innovation and strategic partnerships to support the development
+                and delivery of practical, reliable and forward-looking solutions
+                across residential, commercial, industrial and institutional sectors.
+              </p>
+
+              <a href="/about">Discover more <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus">
+          <span class="focus-heading">OUR AREAS OF FOCUS</span>
+
+          <div class="quick-focus">
+            <p>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M9 1v3 M15 1v3 M9 20v3 M15 20v3" />
+                <path d="M20 9h3 M20 14h3 M1 9h3 M1 14h3" />
+              </svg>
+              Engineering
+            </p>
+
+            <p>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13 2L3 14h7v8l10-12h-7z"/>
+              </svg>
+              Energy
+            </p>
+
+            <p>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <rect x="9" y="11" width="6" height="5" rx="1"/>
+                <path d="M10 11V9a2 2 0 1 1 4 0v2"/>
+              </svg>
+              Smart Security
+            </p>
+          </div>
+        </div>
+      </section>
+
     </main>
     <script type="module" src="/src/main.js"></script>
   </body>
