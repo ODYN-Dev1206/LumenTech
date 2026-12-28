@@ -1,0 +1,246 @@
+@use '../abstracts' as *;
+
+.services-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: clamp(5rem, 12vw, 15rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  gap: 1.5rem;
+  overflow: hidden;
+
+  h2 {
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    margin: 0;
+  }
+
+  .services {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    .electrical,
+    .solar,
+    .security {
+      background: #252C35;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 0.75rem;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+      &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.24);
+        border-color: rgba(214, 168, 79, 0.25);
+      }
+
+      .article-img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .intro {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 0.75rem;
+        width: 100%;
+        padding: clamp(1.5rem, 3vw, 2.5rem);
+        color: #F4F5F6;
+
+        h3 {
+          font-size: clamp(1.5rem, 2.2vw, 2rem);
+          line-height: 1.2;
+          margin: 0;
+        }
+
+        p {
+          color: #AAB2BC;
+          font-size: clamp(0.9rem, 1.1vw, 1rem);
+          line-height: 1.7;
+          margin: 0;
+        }
+
+        a {
+          display: inline-block;
+          color: $electricgold;
+          font-size: 0.9rem;
+          font-weight: 500;
+          text-decoration: none;
+          padding: 0.4rem 0;
+          margin-top: 0.25rem;
+          transition: color 0.25s ease;
+
+          &:hover {
+            color: #F4F5F6;
+          }
+
+          &:focus-visible {
+            outline: 2px solid $electricgold;
+            outline-offset: 4px;
+          }
+        }
+      }
+    }
+
+  
+    .electrical {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      width: 100%;
+      min-height: 20rem;
+
+      .article-img {
+        min-height: 20rem;
+      }
+
+      .intro {
+        min-height: 20rem;
+      }
+    }
+
+
+    .sub-services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+
+      .solar,
+      .security {
+        display: grid;
+        grid-template-rows: 11rem 1fr;
+        min-width: 0;
+        min-height: 26rem;
+
+        .intro {
+          min-height: 15rem;
+        }
+      }
+    }
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .services-section {
+    padding: 1.5rem;
+
+    .services {
+      gap: 1.5rem;
+
+      .electrical {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        min-height: 24rem;
+
+        .article-img,
+        .intro {
+          min-height: 24rem;
+        }
+
+        .intro {
+          padding: 1.5rem;
+        }
+      }
+
+      .sub-services {
+        gap: 1.25rem;
+
+        .solar,
+        .security {
+          grid-template-rows: 9rem 1fr;
+          min-height: 24rem;
+
+          .intro {
+            padding: 1.25rem;
+            min-height: 15rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width: 767.98px) {
+  .services-section {
+    margin-top: 5rem;
+    padding: 1.25rem;
+    gap: 1.25rem;
+
+    .services {
+      gap: 1.5rem;
+
+      .electrical {
+        grid-template-columns: 1fr;
+        grid-template-rows: 14rem auto;
+        min-height: auto;
+
+        .article-img {
+          min-height: 14rem;
+        }
+
+        .intro {
+          min-height: 15rem;
+          padding: 1.5rem;
+        }
+      }
+
+
+      .sub-services {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;.solar,
+        .security {
+          grid-template-rows: 13rem auto;
+          min-height: auto;
+
+          .intro {
+            min-height: 14rem;
+            padding: 1.5rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width: 480px) {
+  .services-section {
+    padding: 1rem;
+
+    .services {
+      .electrical {
+        grid-template-rows: 12rem auto;
+
+        .article-img {
+          min-height: 12rem;
+        }
+
+        .intro {
+          min-height: 14rem;
+          padding: 1.25rem;
+        }
+      }
+
+      .sub-services {
+        .solar,
+        .security {
+          grid-template-rows: 11rem auto;
+
+          .intro {
+            min-height: 13rem;
+            padding: 1.25rem;
+          }
+        }
+      }
+    }
+  }
+}

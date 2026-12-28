@@ -2,6 +2,7 @@ const photos = [
   {
     name: "Engineer working on a main box",
     id: "workingEngineer1",
+    keyword: "electeng",
     src: "/images/hero/pexels-aizat-ramlan-1291546-9679179.jpg",
     alt: "Engineer on a main"
   },
@@ -9,6 +10,7 @@ const photos = [
   {
     name: "Engineer working on a box",
     id: "workingEngineer2",
+    keyword: "electeng",
     src: "/images/hero/pexels-bybulatt-1243575272-33694019.jpg",
     alt: "Engineer on a box"
   },
@@ -16,27 +18,31 @@ const photos = [
   {
     name: "Solar panel laid out",
     id: "workingEngineer3",
-    src: "images/hero/pexels-thisisengineering-19895911.jpg",
+    keyword: "electeng",
+    src: "images/hero/pexels-farlight-34969202.jpg",
     alt: "Laid out Solar Panel"
   },
 
   {
     name: "Engineer working on a power line",
     id: "workingEngineer4",
-    src: "/images/hero/pexels-florida-solar-fix-2154752009-33379360.jpg",
+    keyword: "electeng",
+    src: "/images/hero/pexels-rolanddrz-16880204.jpg",
     alt: "Engineer working on a power line"
   },
 
   {
     name: "Clean Solar Panel",
     id: "solarPanel1",
-    src: "/images/hero/pexels-rolanddrz-16880204.jpg",
+    keyword: "solar",
+    src: "/images/hero/pexels-kelly-4320480.jpg",
     alt: "Neatly arranged Solar Panel"
   },
 
   {
     name: "Focused Solar Panel",
     id: "solarPanel2",
+    keyword: "solar",
     src: "/images/hero/pexels-elite-power-group-661996115-38171120.jpg",
     alt: "Neatly arranged Solar Panel"
   },
@@ -44,6 +50,7 @@ const photos = [
   {
     name: "Blue Sky Solar Panel View",
     id: "solarPanel3",
+    keyword: "solar",
     src: "/images/hero/pexels-pixabay-371900.jpg",
     alt: "Sky View Solar Panel"
   },
@@ -58,13 +65,14 @@ const photos = [
   {
     name: "Meter Switch",
     id: "switch2",
-    src: "/images/hero/pexels-kelly-4320480.jpg",
+    src: "/images/hero/pexels-elite-power-group-661996115-38171184.jpg",
     alt: "Power Switch"
   },
 
   {
     name: "Uninstalled CCTV Camera",
     id: "cctv1",
+    keyword: "security",
     src: "/images/hero/pexels-jakubzerdzicki-27662922.jpg",
     alt: "Dismantled CCTV Camera"
   },
@@ -72,6 +80,7 @@ const photos = [
   {
     name: "Installed CCTV Camera",
     id: "cctv2",
+    keyword: "security",
     src: "/images/hero/pexels-hert-41070990.jpg",
     alt: "Installed CCTV Camera"
   },

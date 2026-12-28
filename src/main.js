@@ -27,3 +27,13 @@ setInterval(() => {
   current = (current + 1) % slides.length;
   showPhoto();
 }, 3600000);
+
+
+document.querySelectorAll(".article-img").forEach((img) => {
+  const matches = photos.filter((p) => p.keyword === img.dataset.keyword);
+  if (matches.length === 0) return;
+
+  const photo = matches[Math.floor(Math.random() * matches.length)];
+  img.src = photo.src;
+  img.alt = photo.alt || photo.name;
+});
