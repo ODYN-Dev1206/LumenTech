@@ -1,0 +1,259 @@
+@use '../abstracts' as *;
+
+.featured-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  width: 100%;
+  padding: clamp(2rem, 4vw, 3.5rem);
+
+  background-color: $midnightcharcoal;
+  color: $cloudwhite;
+
+  overflow: hidden;
+
+  .projects-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    span {
+      color: $electricgold;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .view-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      color: $steelgrey;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+
+      transition: color 0.25s ease;
+
+      &:hover {
+        color: $electricgold;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $electricgold;
+        outline-offset: 4px;
+      }
+    }
+  }
+
+  .project-grid {
+    display: grid;
+
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+
+    gap: 1.25rem;
+    align-items: stretch;
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      cursor: pointer;
+
+      position: relative;
+      isolation: isolate;
+
+      min-width: 0;
+      height: 18rem;
+
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 0.85rem;
+
+      overflow: hidden;
+      background-color: $slategraphite;
+
+      box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.2),
+        0 1px 3px rgba(0, 0, 0, 0.12);
+
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+      .card-img {
+        position: absolute;
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        z-index: 0;
+
+        transition: transform 0.5s ease;
+      }
+
+      .card-overlay {
+        position: absolute;
+        inset: 0;
+
+        background: linear-gradient(
+          0deg,
+          rgba(21, 25, 31, 0.98) 0%,
+          rgba(21, 25, 31, 0.75) 40%,
+          rgba(21, 25, 31, 0.08) 100%
+        );
+
+        z-index: 1;
+      }
+
+      .card-content {
+        position: relative;
+        z-index: 2;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+
+        padding: 1.25rem;
+
+        .card-category {
+          color: $electricgold;
+          font-size: 0.7rem;
+          font-weight: 600;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+        }
+
+        .card-name {
+          color: $cloudwhite;
+          font-size: 1.05rem;
+          font-weight: 600;
+          line-height: 1.4;
+
+          margin: 0;
+        }
+      }
+
+      &:hover {
+        transform: translateY(-4px);
+
+        border-color: rgba(214, 168, 79, 0.6);
+
+        box-shadow:
+          0 12px 28px rgba(0, 0, 0, 0.3),
+          0 0 0 1px rgba(214, 168, 79, 0.12);
+
+        .card-img {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-projects {
+    padding: 2rem;
+
+    .project-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+
+      .project-card {
+        height: 16rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .featured-projects {
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    .projects-heading {
+      align-items: flex-start;
+
+      h2 {
+        font-size: clamp(1.5rem, 4vw, 2rem);
+        white-space: nowrap;
+      }
+
+      .view-all {
+        font-size: 0.8rem;
+        white-space: nowrap;
+        align-self: flex-end;
+      }
+    }
+
+    .project-grid {
+      display: grid;
+
+      grid-template-columns: none;
+      grid-template-rows: 1fr;
+
+      grid-auto-flow: column;
+      grid-auto-columns: 82%;
+
+      gap: 1rem;
+
+      scrollbar-width: none; 
+
+      &::-webkit-scrollbar {
+        display: none; 
+      }
+
+      overflow-x: auto;
+      overflow-y: hidden;
+
+      padding-bottom: 0.75rem;
+
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 0.25rem;
+
+      overscroll-behavior-inline: contain;
+      -webkit-overflow-scrolling: touch;
+
+      .project-card {
+        height: 17rem;
+        scroll-snap-align: start;
+      }
+
+      &::-webkit-scrollbar {
+        height: 4px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: $slategraphite;
+        border-radius: 1rem;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background: $electricgold;
+        border-radius: 1rem;
+      }
+    }
+  }
+}

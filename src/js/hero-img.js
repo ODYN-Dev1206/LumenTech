@@ -2,7 +2,8 @@ const photos = [
   {
     name: "Engineer working on a main box",
     id: "workingEngineer1",
-    keywords: ["electeng", "about"],
+    keywords: ["electeng", "about", "projects"],
+    category: "engineering",
     src: "/images/hero/pexels-aizat-ramlan-1291546-9679179.jpg",
     alt: "Engineer on a main"
   },
@@ -10,23 +11,26 @@ const photos = [
   {
     name: "Engineer working on a box",
     id: "workingEngineer2",
-    keywords: ["electeng"],
+    keywords: ["electeng", "projects"],
+    category: "engineering",
     src: "/images/hero/pexels-bybulatt-1243575272-33694019.jpg",
     alt: "Engineer on a box"
   },
 
   {
-    name: "Solar panel laid out",
+    name: "Engineering on a power pole",
     id: "workingEngineer3",
-    keywords: ["electeng"],
+    keywords: ["electeng", "projects"],
+    category: "engineering",
     src: "/images/hero/pexels-farlight-34969202.jpg",
-    alt: "Laid out Solar Panel"
+    alt: "Engineer working on a pole"
   },
 
   {
     name: "Engineer working on a power line",
     id: "workingEngineer4",
-    keywords: ["electeng"],
+    keywords: ["electeng", "projects"],
+    category: "engineering",
     src: "/images/hero/pexels-rolanddrz-16880204.jpg",
     alt: "Engineer working on a power line"
   },
@@ -34,7 +38,8 @@ const photos = [
   {
     name: "Clean Solar Panel",
     id: "solarPanel1",
-    keywords: ["solar"],
+    keywords: ["solar", "projects"],
+    category: "energy",
     src: "/images/hero/pexels-kelly-4320480.jpg",
     alt: "Neatly arranged Solar Panel"
   },
@@ -45,6 +50,15 @@ const photos = [
     keywords: ["solar"],
     src: "/images/hero/pexels-elite-power-group-661996115-38171120.jpg",
     alt: "Neatly arranged Solar Panel"
+  },
+
+  {
+    name: "Solar panel laid out",
+    id: "workingEngineer3",
+    keywords: ["electeng", "projects"],
+    category: "energy",
+    src: "/images/hero/pexels-dimitri-c-33524157-7102661.jpg",
+    alt: "Laid out Solar Panel"
   },
 
   {
