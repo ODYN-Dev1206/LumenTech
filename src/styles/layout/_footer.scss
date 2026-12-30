@@ -1,0 +1,197 @@
+@use '../abstracts' as *;
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem clamp(1rem, 4vw, 3.5rem) 0.75rem;
+
+  border-top: 1px solid rgba($technologyblue, 0.55);
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.15);
+
+  .main {
+    display: grid;
+    grid-template-columns: 1.75fr 1.25fr 1.1fr 0.9fr;
+    gap: clamp(1.25rem, 2.5vw, 2.5rem);
+    align-items: start;
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+
+      img {
+        width: auto;
+        height: 5rem;
+        object-fit: contain;
+        object-position: left;
+      }
+
+      p {
+        font-size: clamp(0.8rem, 0.9vw, 1rem);
+        max-width: 54ch;
+        line-height: 1.7;
+        letter-spacing: 0.4px;
+      }
+    }
+
+    .approach {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+
+      span {
+        color: $electricgold;
+        font-weight: 600;
+        letter-spacing: 1px;
+        font-size: clamp(0.95rem, 1.1vw, 1.2rem);
+        margin-bottom: 0.2rem;
+      }
+
+      p {
+        margin: 0;
+        letter-spacing: 0.4px;
+        font-size: clamp(0.8rem, 0.9vw, 0.95rem);
+        line-height: 1.5;
+      }
+    }
+
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+
+      span {
+        color: $electricgold;
+        font-weight: 600;
+        letter-spacing: 1px;
+        font-size: clamp(0.95rem, 1.1vw, 1.2rem);
+        margin-bottom: 0.2rem;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        text-align: left;
+        font-size: clamp(0.8rem, 0.9vw, 0.95rem);
+        line-height: 1.5;
+        text-decoration: none;
+        color: $steelgrey;
+        transition: color 0.3s ease;
+
+        svg {
+          flex-shrink: 0;
+          color: $technologyblue;
+        }
+
+        &:hover {
+          color: $electricgold;
+        }
+      }
+    }
+
+    .connect {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+
+      span {
+        color: $electricgold;
+        font-weight: 600;
+        letter-spacing: 1px;
+        font-size: clamp(0.95rem, 1.1vw, 1.2rem);
+      }
+
+      .social {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+
+        a {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: $steelgrey;
+          font-size: 1.2rem;
+          text-decoration: none;
+          transition: color 0.3s ease, transform 0.3s ease;
+
+          &:hover {
+            color: $electricgold;
+            transform: translateY(-3px);
+          }
+        }
+      }
+
+      p {
+        margin: 0;
+        letter-spacing: 0.4px;
+        font-size: clamp(0.8rem, 0.9vw, 0.95rem);
+        line-height: 1.5;
+      }
+    }
+  }
+
+  .copyright {
+    text-align: center;
+    margin: 1.5rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba($steelgrey, 0.2);
+    letter-spacing: 0.4px;
+    font-size: clamp(0.75rem, 0.85vw, 0.9rem);
+    color: $steelgrey;
+  }
+}
+
+
+@media (max-width: 900px) {
+  footer {
+    .main {
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem 2.5rem;
+
+      .brand {
+        img {
+          height: 4.5rem;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width: 767.98px) {
+  footer {
+    padding: 1.5rem 1rem 0.75rem;
+
+    .main {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+
+      .brand {
+        img {
+          height: 4rem;
+        }
+      }
+
+      .approach,
+      .contact,
+      .connect {
+        gap: 0.75rem;
+      }
+
+      .connect {
+        .social {
+          gap: 1.25rem;
+        }
+      }
+    }
+
+    .copyright {
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+  }
+}
